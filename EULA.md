@@ -2,7 +2,7 @@
 
 Last updated: December 20, 2026
 
-This End User License Agreement ("Agreement") is between you ("you") and [YOUR LEGAL NAME] ("the Developer") and covers the game Last Knight, including its executable, data files, audio, and any updates the Developer releases (together, "the Game"). By downloading, installing or playing the Game, you agree to this Agreement. If you do not agree, do not download or play the Game.
+This End User License Agreement ("Agreement") is between you ("you") and Gage Molly ("the Developer") and covers the game Last Knight, including its executable, data files, audio, and any updates the Developer releases (together, "the Game"). By downloading, installing or playing the Game, you agree to this Agreement. If you do not agree, do not download or play the Game.
 
 ## 1. License
 
@@ -61,8 +61,8 @@ The Developer may update this Agreement. The version that ships with a release a
 
 ## 12. General
 
-If any part of this Agreement is found unenforceable, the rest stays in effect. This Agreement is the whole agreement between you and the Developer about the Game. It is governed by the laws of [YOUR STATE OR COUNTRY], without regard to conflict-of-law rules.
+If any part of this Agreement is found unenforceable, the rest stays in effect. This Agreement is the whole agreement between you and the Developer about the Game. It is governed by the laws of New York State, without regard to conflict-of-law rules.
 
 ## Contact
 
-Questions about this Agreement: [YOUR CONTACT EMAIL OR GITHUB ISSUES LINK]
+Questions about this Agreement: Gmmolly05@gmail.com
