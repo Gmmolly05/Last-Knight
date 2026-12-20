@@ -1,0 +1,30 @@
+# Development files
+.vs/
+.vscode/
+.idea/
+
+# Build artifacts
+bin/
+obj/
+Debug/
+Release/
+
+# Source code
+*.cs
+*.csproj
+*.sln
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives (if not intentionally tracked)
+*.zip
+*.7z
+*.rar
